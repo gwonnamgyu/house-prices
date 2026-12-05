@@ -1,0 +1,9 @@
+removed,reason,retained,r
+AgeAtSale,correlation,YearBuilt,-0.999071697324976
+TotalArea,linear dependence,,
+YearsSinceRemodel,correlation,YearRemodAdd,-0.9979644753135054
+Neighborhood_Veenker,linear dependence,,
+HouseStyle_SLvl,linear dependence,,
+KitchenQual_TA,linear dependence,,
+Exterior1st_WdShing,linear dependence,,
+Electrical_SBrkr,linear dependence,,
